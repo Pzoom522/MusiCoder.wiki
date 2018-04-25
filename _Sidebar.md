@@ -1,29 +1,28 @@
 - [项目信息](home.md)
-- 整体架构Overview.md
-- 客户端Client.md
-  - 配置要求
-  - 安装部署
+- [整体架构](0 Overview.md)
+- [客户端](1 Client.md)
+  - [配置要求](https://github.com/Pzoom522/MusiCoder/wiki/1.0-Requirements-&-Installation#%E9%85%8D%E7%BD%AE%E8%A6%81%E6%B1%82)
+  - [安装部署](https://github.com/Pzoom522/MusiCoder/wiki/1.0-Requirements-&-Installation#安装部署)
   - 最佳实践
-    - 上传音乐Load Music.md
-    - 播放与剪辑Play & Edit.md
-    - 目标质感选择Choose Texture.md
-    - 深度质感转换Deep Texture Transfer.md
-    - 输出音乐Output.md
+    - [上传音乐](1.1.0 Load Music.md)
+    - [播放与剪辑](1.1.1 Play & Edit.md)
+    - [目标质感选择](1.1.2 Choose Texture.md)
+    - [深度质感转换](1.1.3 Deep Texture Transfer.md)
+    - [输出音乐](1.1.4 Output.md)
   - 其它说明
-    - 网络连接问题
-    - 播放音量问题
-    - 音乐加载问题
-- 服务器端
-  - 配置要求
-    - 硬件及系统
-    - 软件及环境
-    - 预训练模型
-  - 安装部署
+    - [网络连接问题](https://github.com/Pzoom522/MusiCoder/wiki/1.2-Exceptional-Cases#%E7%BD%91%E7%BB%9C%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98)
+    - [播放音量问题](https://github.com/Pzoom522/MusiCoder/wiki/1.2-Exceptional-Cases#%E6%92%AD%E6%94%BE%E9%9F%B3%E9%87%8F%E9%97%AE%E9%A2%98)
+    - [音乐加载问题](https://github.com/Pzoom522/MusiCoder/wiki/1.2-Exceptional-Cases#%E5%8A%A0%E8%BD%BD%E9%97%AE%E9%A2%98)
+- [服务器端](2 Server.md)
+  - [配置要求](https://github.com/Pzoom522/MusiCoder/wiki/2.0-Requirements-&-Installation#%E9%85%8D%E7%BD%AE%E8%A6%81%E6%B1%82)
+    - [硬件及系统](https://github.com/Pzoom522/MusiCoder/wiki/2.0-Requirements-&-Installation#%E7%A1%AC%E4%BB%B6%E5%8F%8A%E7%B3%BB%E7%BB%9F)
+    - [软件及环境](https://github.com/Pzoom522/MusiCoder/wiki/2.0-Requirements-&-Installation#%E8%BD%AF%E4%BB%B6%E5%8F%8A%E7%8E%AF%E5%A2%83)
+    - [预训练模型](https://github.com/Pzoom522/MusiCoder/wiki/2.0-Requirements-&-Installation#%E9%A2%84%E8%AE%AD%E7%BB%83%E6%A8%A1%E5%9E%8B)
+  - [安装部署](https://github.com/Pzoom522/MusiCoder/wiki/2.0-Requirements-&-Installation#%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2)
   - 其它说明
-    - 运行时意外
-    - 临时文件管理
+    - [运行时意外](https://github.com/Pzoom522/MusiCoder/wiki/2.1-Exceptional-Cases#%E8%BF%90%E8%A1%8C%E6%97%B6%E6%84%8F%E5%A4%96)
+    - [临时文件管理](https://github.com/Pzoom522/MusiCoder/wiki/2.1-Exceptional-Cases#%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86)
 - 版权信息
-  - 学术作品
-  - 软件著作权
-  - 开源协议
-
+  - [学术作品](https://github.com/Pzoom522/MusiCoder/wiki/3-Copyrights#%E5%AD%A6%E6%9C%AF%E6%88%90%E6%9E%9C)
+  - [软件著作权](https://github.com/Pzoom522/MusiCoder/wiki/3-Copyrights#%E8%BD%AF%E4%BB%B6%E8%91%97%E4%BD%9C%E6%9D%83)
+  - [开源协议](https://github.com/Pzoom522/MusiCoder/wiki/3-Copyrights#%E5%BC%80%E6%BA%90%E5%8D%8F%E8%AE%AE)
