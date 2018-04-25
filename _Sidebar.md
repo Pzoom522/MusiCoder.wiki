@@ -1,14 +1,14 @@
-- 项目信息
-- 整体架构
-- 客户端
+- [项目信息](home.md)
+- 整体架构Overview.md
+- 客户端Client.md
   - 配置要求
   - 安装部署
   - 最佳实践
-    - 上传音乐
-    - 播放与剪辑
-    - 目标质感选择
-    - 深度质感转换
-    - 输出音乐
+    - 上传音乐Load Music.md
+    - 播放与剪辑Play & Edit.md
+    - 目标质感选择Choose Texture.md
+    - 深度质感转换Deep Texture Transfer.md
+    - 输出音乐Output.md
   - 其它说明
     - 网络连接问题
     - 播放音量问题
