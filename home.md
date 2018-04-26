@@ -6,4 +6,4 @@
 
 ![img](img/qrcode/github.png)|![img](img/qrcode/sourceforge.png)|![img](img/qrcode/bilibili.png)
 :-:|:-:|:-:
-开源代码|项目页面|介绍视频
+开源代码:open_file_folder:|项目页面:construction:|介绍视频:video_camera:
