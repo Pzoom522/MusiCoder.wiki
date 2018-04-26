@@ -2,7 +2,7 @@
 # 基于深度学习的轻量化音乐质感转换系统
 # ```v1.0.0-beta项目文档```
 
-我们的项目已经在[GitHub]()开源，并在[SourceForge]()上发布。您也可以前往[Bilibili]()查看我们的介绍视频。
+我们的项目已经在[GitHub](https://github.com/Pzoom522/MusiCoder)开源，并在[SourceForge](https://sourceforge.net/p/musicoder)上发布。您也可以前往[Bilibili](https://www.bilibili.com/video/av22386731/)查看我们的介绍视频。
 
 ![img](img/qrcode/github.png)|![img](img/qrcode/sourceforge.png)|![img](img/qrcode/bilibili.png)
 :-:|:-:|:-:
